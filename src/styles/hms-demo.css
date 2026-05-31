@@ -1,0 +1,82 @@
+/* ─── HMS DEMO PAGE ─── */
+
+/* NAV overrides for hms-demo */
+.hms-demo-page .nav {
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(12px);
+}
+.hms-demo-page .nav-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* HERO */
+.hd-hero { padding: 0 0 0 var(--pad); display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; background: #fff; min-height: calc(100vh - var(--nav)); }
+.hd-hero-left { padding: 60px 0; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 20px; border: 1.5px solid var(--border); border-radius: 100px; padding: 6px 14px; }
+.hero-eyebrow-dot { width: 6px; height: 6px; background: var(--orange); border-radius: 50%; }
+.hd-h1 { font-size: clamp(36px, 4.2vw, 58px); font-weight: 700; line-height: 1.15; letter-spacing: -.5px; color: var(--text); margin-bottom: 16px; }
+.hd-hero-desc { font-size: 17px; color: var(--muted); line-height: 1.7; margin-bottom: 32px; max-width: 460px; }
+.hero-ctas { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.hero-cta-primary { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border: none; border-radius: 8px; font-size: 15px; font-weight: 700; color: #fff; background: var(--green); cursor: pointer; text-decoration: none; font-family: 'Hanken Grotesk', sans-serif; }
+.hero-cta-primary:hover { background: #142f24; }
+.hero-cta-ghost { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--text); text-decoration: none; cursor: pointer; border: 1.5px solid var(--border); padding: 12px 22px; border-radius: 8px; }
+.hero-cta-ghost:hover { background: #F9FAFB; }
+.hd-hero-img-wrap { display: flex; align-items: center; justify-content: flex-end; padding: 40px 80px 40px 0; }
+.hd-hero-img-wrap img { width: 100%; max-width: 960px; border-radius: 16px; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.12); }
+
+/* ONE PLATFORM */
+.platform-section { padding: 72px var(--pad); background: #fff; text-align: center; }
+.platform-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+.platform-badge-dot { width: 7px; height: 7px; background: var(--orange); border-radius: 50%; }
+.platform-h2 { font-size: clamp(32px, 3.5vw, 48px); font-weight: 800; letter-spacing: -.5px; color: var(--text); margin-bottom: 14px; line-height: 1.15; }
+.platform-desc { font-size: 18px; color: var(--muted); line-height: 1.7; max-width: 600px; margin: 0 auto 56px; }
+.role-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.role-card { background: #fff; border: 1px solid #E5E7EB; border-radius: 18px; overflow: hidden; text-align: left; transition: transform .2s, box-shadow .2s; box-shadow: 0 4px 6px rgba(0,0,0,0.04), 0 12px 32px rgba(0,0,0,0.08), 0 2px 0 #E5E7EB; }
+.role-card:hover { transform: translateY(-6px); box-shadow: 0 8px 16px rgba(0,0,0,.06), 0 20px 48px rgba(28,74,59,0.12); }
+.role-card-img { width: 100%; height: 280px; overflow: hidden; background: #e5e7eb; }
+.role-card-img img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; transition: transform 0.3s; }
+.role-card:hover .role-card-img img { transform: scale(1.04); }
+.role-card-body { padding: 24px; }
+.role-card-title { font-size: 19px; font-weight: 800; color: var(--text); margin-bottom: 10px; }
+.role-card-desc { font-size: 15px; color: var(--muted); line-height: 1.6; }
+
+/* HOSPITAL AT A GLANCE */
+.glance-section { padding: 80px var(--pad); background: #F9FAFB; }
+.glance-h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 700; color: var(--text); letter-spacing: -.3px; margin-bottom: 10px; }
+.glance-desc { font-size: 17px; color: var(--muted); line-height: 1.6; margin-bottom: 32px; }
+.glance-grid { display: grid; grid-template-columns: 1fr 720px 1fr; gap: 48px; align-items: center; }
+.glance-features { display: flex; flex-direction: column; gap: 20px; }
+.glance-feat { display: flex; align-items: center; gap: 12px; font-size: 16px; color: var(--text); line-height: 1.5; font-weight: 500; }
+.glance-feat svg { width: 18px; height: 18px; flex-shrink: 0; color: var(--green); }
+.glance-feat-link { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: var(--green); text-decoration: none; margin-top: 32px; }
+.glance-overview { border-radius: 20px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.04), 0 20px 60px rgba(0,0,0,0.12); }
+.glance-overview img { width: 100%; display: block; }
+.glance-right { display: flex; flex-direction: column; gap: 20px; }
+.glance-comp-card { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; display: flex; align-items: flex-start; gap: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.glance-comp-ico { width: 42px; height: 42px; border-radius: 12px; background: #F0FDF4; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.glance-comp-ico svg { width: 20px; height: 20px; color: var(--green); }
+.glance-comp-title { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.glance-comp-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+/* ACTION BANNER */
+.action-banner-wrap { margin: 0 var(--pad); }
+.action-banner { background: #F9FAFB; border: 1px solid var(--border); border-radius: 12px; padding: 20px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.action-banner-text { font-size: 14px; font-weight: 500; color: var(--text); }
+.action-banner-text span { color: var(--muted); font-weight: 400; margin-left: 8px; }
+.action-banner-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; color: #fff; background: var(--green); cursor: pointer; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.action-banner-btn:hover { background: #142f24; }
+.action-banner-btn svg { width: 13px; height: 13px; }
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .glance-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .hd-hero { grid-template-columns: 1fr; padding: 40px var(--pad); }
+  .role-cards { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 640px) {
+  .role-cards { grid-template-columns: repeat(2, 1fr); }
+}

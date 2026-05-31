@@ -1,0 +1,16 @@
+import { createContext, useContext, useState } from 'react'
+
+const DemoModalContext = createContext(null)
+
+export function DemoModalProvider({ children }) {
+  const [isOpen, setIsOpen] = useState(false)
+  return (
+    <DemoModalContext.Provider value={{ isOpen, open: () => setIsOpen(true), close: () => setIsOpen(false) }}>
+      {children}
+    </DemoModalContext.Provider>
+  )
+}
+
+export function useDemoModal() {
+  return useContext(DemoModalContext)
+}
