@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyIN0jRdO3d8-H7JIJvJMsUtBARSmhHeOlt26JFS_yGLzivs2c7fKg3HrjyGFD6LAM_PA/exec'
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzXdXylktIrSZXZ-heybvSkMbGox1dS4uOxtcvaZ1munso_J0JD2Wj3N0iBAyMz-50X/exec'
 
 const COUNTRY_CODES = [
   { code: '+91', label: '🇮🇳 +91' },
